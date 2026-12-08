@@ -1,7 +1,5 @@
 <div align="center">
-<img src="./header.svg" width="100%" />
-<br /><br />
-<img src="./typing.svg" />
+<img src="./banner.svg" width="100%" alt="조현우 · Backend Developer" />
 <br /><br />
 <a href="mailto:johunwoo123456@gmail.com"><img src="https://img.shields.io/badge/EMAIL-johunwoo123456@gmail.com-2F80ED?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://app.notion.com/p/3dd1b8b9abf48116bf01e26856a457cf"><img src="https://img.shields.io/badge/NOTION-%ED%95%99%EC%8A%B5%20%EC%A0%95%EB%A6%AC-2F80ED?style=for-the-badge&logo=notion&logoColor=white" /></a>
@@ -38,7 +36,7 @@
 <p><b>My Role</b> — 입구 카메라·AI 인식 모듈, 차단기 제어, YOLOv8 모델 학습 (Python 파트)</p>
 <p><b>문제 해결</b> — 차량이 아닌 물체의 오인식과 원거리 번호판 OCR 실패를 줄여 인식 정확도 개선</p>
 <p><code>Python</code> <code>YOLOv8</code> <code>OpenCV</code> <code>FastAPI</code> <code>Raspberry Pi</code> <code>Arduino</code></p>
-<a href="[레포 주소]"><img src="https://img.shields.io/badge/AI%20%2F%20IoT-REPO-2F80ED?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/hanwooya361/entry"><img src="https://img.shields.io/badge/AI%20%2F%20IoT-REPO-2F80ED?style=for-the-badge&logo=github&logoColor=white" /></a>
 </td>
 </tr>
 </table>
