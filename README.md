@@ -37,6 +37,7 @@
 <p><b>문제 해결</b> — 차량이 아닌 물체의 오인식과 원거리 번호판 OCR 실패를 줄여 인식 정확도 개선</p>
 <p><code>Python</code> <code>YOLOv8</code> <code>OpenCV</code> <code>FastAPI</code> <code>Raspberry Pi</code> <code>Arduino</code></p>
 <a href="https://github.com/hanwooya361/entry"><img src="https://img.shields.io/badge/AI%20%2F%20IoT-REPO-2F80ED?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/hanwooya361/server"><img src="https://img.shields.io/badge/FastAPI%20Server-REPO-2F80ED?style=for-the-badge&logo=github&logoColor=white" /></a>
 </td>
 </tr>
 </table>
