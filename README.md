@@ -21,21 +21,21 @@
 <p align="center">
 <a href="https://github.com/hanwooya361/entry"><img src="./assets/project-parkon.svg" width="100%" alt="parkon" /></a>
 <br />
-<a href="https://github.com/hanwooya361/entry"><img src="https://img.shields.io/badge/AI%20/%20IoT-REPO-3776AB?style=for-the-badge&logo=python&logoColor=white" /></a>
-<a href="https://github.com/hanwooya361/server"><img src="https://img.shields.io/badge/SERVER-REPO-009688?style=for-the-badge&logo=fastapi&logoColor=white" /></a>
+<a href="https://github.com/hanwooya361/entry"><img src="https://img.shields.io/badge/AI%20%2F%20IoT-REPO-4F9DFF?style=for-the-badge&logo=python&logoColor=white&labelColor=0D1117" /></a>
+<a href="https://github.com/hanwooya361/server"><img src="https://img.shields.io/badge/SERVER-REPO-4F9DFF?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=0D1117" /></a>
 </p>
 <br />
 <p align="center">
 <a href="https://github.com/SeungMinShin01/WMS"><img src="./assets/project-wms.svg" width="100%" alt="wms" /></a>
 <br />
-<a href="https://github.com/SeungMinShin01/WMS"><img src="https://img.shields.io/badge/TEAM-REPO-6DB33F?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/SeungMinShin01/WMS"><img src="https://img.shields.io/badge/TEAM-REPO-2F80ED?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" /></a>
 </p>
 <br />
 <p align="center">
 <a href="https://github.com/main2-delivery/backend"><img src="./assets/project-ddip.svg" width="100%" alt="ddip" /></a>
 <br />
-<a href="https://github.com/main2-delivery/backend"><img src="https://img.shields.io/badge/BACKEND-REPO-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" /></a>
-<a href="https://github.com/main2-delivery/customer-app"><img src="https://img.shields.io/badge/APP-REPO-02569B?style=for-the-badge&logo=flutter&logoColor=white" /></a>
+<a href="https://github.com/main2-delivery/backend"><img src="https://img.shields.io/badge/BACKEND-REPO-7B61FF?style=for-the-badge&logo=springboot&logoColor=white&labelColor=0D1117" /></a>
+<a href="https://github.com/main2-delivery/customer-app"><img src="https://img.shields.io/badge/APP-REPO-7B61FF?style=for-the-badge&logo=flutter&logoColor=white&labelColor=0D1117" /></a>
 </p>
 <br />
 <details>
