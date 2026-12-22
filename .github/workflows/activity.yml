@@ -1,4 +1,4 @@
-name: Generate pacman contribution graph
+name: Generate contribution graph
 
 on:
   schedule:
@@ -15,9 +15,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: abozanona/pacman-contribution-graph@main
-        with:
-          github_user_name: ${{ github.repository_owner }}
+      - uses: actions/checkout@v4
+      - run: python3 scripts/gen_grid.py dist/contrib-grid.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - run: sudo cp -r profile-3d-contrib dist/
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
