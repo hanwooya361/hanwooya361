@@ -125,9 +125,5 @@
 <br />
 <h2> Contributions</h2>
 <p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hanwooya361/hanwooya361/output/pacman-contribution-graph-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hanwooya361/hanwooya361/output/pacman-contribution-graph.svg" />
-<img alt="pacman contribution graph" src="https://raw.githubusercontent.com/hanwooya361/hanwooya361/output/pacman-contribution-graph.svg" width="100%" />
-</picture>
+<img src="https://raw.githubusercontent.com/hanwooya361/hanwooya361/output/profile-3d-contrib/profile-night-green.svg" alt="3D contribution graph" width="100%" />
 </p>
