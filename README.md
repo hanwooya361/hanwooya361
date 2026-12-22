@@ -125,5 +125,5 @@
 <br />
 <h2> Contributions</h2>
 <p align="center">
-<img src="https://raw.githubusercontent.com/hanwooya361/hanwooya361/output/profile-3d-contrib/profile-night-green.svg" alt="3D contribution graph" width="100%" />
+<img src="https://raw.githubusercontent.com/hanwooya361/hanwooya361/output/contrib-grid.svg" alt="contribution graph" width="100%" />
 </p>

@@ -1,4 +1,4 @@
-name: Generate 3D contribution graph
+name: Generate contribution graph
 
 on:
   schedule:
@@ -15,11 +15,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/gen_grid.py dist/contrib-grid.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
       - uses: yoshi389111/github-profile-3d-contrib@latest
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-      - run: mkdir -p dist && cp -r profile-3d-contrib dist/
+      - run: sudo cp -r profile-3d-contrib dist/
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
