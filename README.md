@@ -18,42 +18,25 @@
 </div>
 <br />
 <h2> Projects</h2>
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🚗 PARK-ON</h3>
-<p><b>스마트 아파트 주차 관리 시스템</b> · 졸업작품 · 4인 · 2025.07 ~ 2026.06</p>
-<p>입구 카메라로 차량과 번호판을 인식하고, 인식 결과에 따라 차단기를 자동으로 제어하는 주차 관리 시스템입니다. 미니어처 RC카로 실제 환경을 시뮬레이션했습니다.</p>
-<p><b>My Role</b> — 입구 카메라 · AI 인식 모듈, 차단기 제어, YOLOv8 모델 학습 (Python 파트)</p>
-<p><b>문제 해결</b> — 차량이 아닌 물체의 오인식과 원거리 번호판 OCR 실패를 줄여 인식 정확도 개선. 서버 장애 시 차단기를 닫힌 상태로 유지(<b>fail-safe</b>)</p>
-<p><code>Python</code> <code>YOLOv8</code> <code>OpenCV</code> <code>EasyOCR</code> <code>FastAPI</code> <code>Raspberry Pi</code> <code>Arduino</code></p>
+<p align="center">
+<a href="https://github.com/hanwooya361/entry"><img src="./assets/project-parkon.svg" width="100%" alt="parkon" /></a>
+<br />
 <a href="https://github.com/hanwooya361/entry"><img src="https://img.shields.io/badge/AI%20/%20IoT-REPO-3776AB?style=for-the-badge&logo=python&logoColor=white" /></a>
 <a href="https://github.com/hanwooya361/server"><img src="https://img.shields.io/badge/SERVER-REPO-009688?style=for-the-badge&logo=fastapi&logoColor=white" /></a>
-</td>
-<td width="50%" valign="top">
-<h3>📦 WMS</h3>
-<p><b>식품 창고 관리 시스템</b> · 국비 1차 정규 프로젝트 · 4인 · 2026.09 ~ 2026.10</p>
-<p>상온 가공식품 · 건강기능식품 창고의 입고부터 적재, 출고, 재고 이력까지 관리하는 WMS입니다. 실제 도메인에 배포해 운영 지표를 모니터링했습니다.</p>
-<p><b>My Role</b> — 입고 파트 전담 (입고 등록 → 검수 → 적재), 입출고 공통 엑셀 등록 모듈 분리</p>
-<p><b>성과</b> — 20명 동시 적재에서 중복 적재 <b>성공 10건 → 1건</b>, 재고 <b>800 → 80박스</b>로 정합성 확보. k6 측정 결과를 근거로 <b>조건부 UPDATE + 대기열 방식</b> 결정</p>
-<p><code>Java</code> <code>Spring Boot</code> <code>JPA</code> <code>MySQL</code> <code>Flyway</code> <code>React</code> <code>k6</code></p>
+</p>
+<br />
+<p align="center">
+<a href="https://github.com/SeungMinShin01/WMS"><img src="./assets/project-wms.svg" width="100%" alt="wms" /></a>
+<br />
 <a href="https://github.com/SeungMinShin01/WMS"><img src="https://img.shields.io/badge/TEAM-REPO-6DB33F?style=for-the-badge&logo=github&logoColor=white" /></a>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<h3>🛵 DDIP (띱)</h3>
-<p><b>로봇 배달 주문 · 배차 플랫폼</b> · 국비 2차 정규 프로젝트 · 5인 · 2026.11.24 ~ 2026.12.28</p>
-<p>가상 배달 로봇 자동 배차와 SSE 실시간 추적, 레시피 기반 재고 자동 차감, 일 · 월별 자동 정산까지 연결한 배달 주문 플랫폼입니다.</p>
-<p><b>My Role</b> — 고객 서비스 백엔드 & Flutter 앱 · AI 음성 주문 에이전트. 선착순 쿠폰, ETA 보정, Redis 장바구니, SSE 주문 추적</p>
-<p><b>성과</b> — 선착순 쿠폰을 <b>Redis Lua + DB 조건부 UPDATE</b>로 처리해 초과 · 중복 발급을 막고, 1,000명 동시 요청에서 <b>품절 응답 5.4배 단축</b> (k6)</p>
-<p><b>설계</b> — 가게별 EWMA로 도착 예측(ETA) 오차를 보정하고, 직선 · 경로 · 횡단보도 3가지 방식을 비교</p>
-<p><code>Java</code> <code>Spring Boot</code> <code>Spring Security</code> <code>MySQL</code> <code>Redis</code> <code>SSE</code> <code>FCM</code> <code>Flutter</code> <code>k6</code></p>
+</p>
+<br />
+<p align="center">
+<a href="https://github.com/main2-delivery/backend"><img src="./assets/project-ddip.svg" width="100%" alt="ddip" /></a>
+<br />
 <a href="https://github.com/main2-delivery/backend"><img src="https://img.shields.io/badge/BACKEND-REPO-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" /></a>
 <a href="https://github.com/main2-delivery/customer-app"><img src="https://img.shields.io/badge/APP-REPO-02569B?style=for-the-badge&logo=flutter&logoColor=white" /></a>
-</td>
-</tr>
-</table>
+</p>
 <br />
 <details>
 <summary><b> Park-On 상세 보기 (AI · IoT 파트)</b></summary>
@@ -123,18 +106,7 @@
 <p><b>협업 방식</b> — 개발 전 커밋 규칙 · JIRA · Git Hook · CI · Flyway를 먼저 정하고, Swagger로 API를 공유하며 파트 간 연동 오류 최소화</p>
 </details>
 <br />
-<h2> My Stats</h2>
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=hanwooya361&locale=en&date_format=M%20j%5B%2C%20Y%5D&background=0D1117&border=30363D&stroke=30363D&ring=2F80ED&fire=2F80ED&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=2F80ED&sideLabels=C9D1D9&dates=8B949E&border_radius=12" alt="GitHub Streak" />
-</div>
-<br />
-<h2> Contributions</h2>
-<div align="center">
-<img src="https://raw.githubusercontent.com/hanwooya361/hanwooya361/output/profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" width="100%" />
-<br /><br />
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hanwooya361/hanwooya361/output/github-snake-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hanwooya361/hanwooya361/output/github-snake.svg" />
-<img alt="contribution snake" src="https://raw.githubusercontent.com/hanwooya361/hanwooya361/output/github-snake.svg" width="100%" />
-</picture>
-</div>
+<h2> Activity</h2>
+<p align="center">
+<img src="https://raw.githubusercontent.com/hanwooya361/hanwooya361/output/stats.svg" width="100%" alt="GitHub 기여 기록" />
+</p>
