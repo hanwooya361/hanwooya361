@@ -125,14 +125,16 @@
 <br />
 <h2> My Stats</h2>
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=hanwooya361&locale=en&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=hanwooya361&locale=en&date_format=M%20j%5B%2C%20Y%5D&background=0D1117&border=30363D&stroke=30363D&ring=2F80ED&fire=2F80ED&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=2F80ED&sideLabels=C9D1D9&dates=8B949E&border_radius=12" alt="GitHub Streak" />
 </div>
 <br />
 <h2> Contributions</h2>
 <div align="center">
+<img src="https://raw.githubusercontent.com/hanwooya361/hanwooya361/output/profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" width="100%" />
+<br /><br />
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hanwooya361/hanwooya361/output/github-snake-dark.svg" />
 <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hanwooya361/hanwooya361/output/github-snake.svg" />
-<img alt="contribution snake" src="https://raw.githubusercontent.com/hanwooya361/hanwooya361/output/github-snake.svg" />
+<img alt="contribution snake" src="https://raw.githubusercontent.com/hanwooya361/hanwooya361/output/github-snake.svg" width="100%" />
 </picture>
 </div>
